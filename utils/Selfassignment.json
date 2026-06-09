@@ -1,0 +1,16 @@
+{
+    "eventTitle": "Testing",
+    "loginEmail": "qasimbinabrarsyed@gmail.com",
+    "loginPassword": "Code!2345",
+    "loginUrl": "https://eventhub.rahulshettyacademy.com",
+    "eventName": "Testing",
+    "eventDescription": "This is a test event",
+    "eventCity": "Karachi",
+    "eventVenue": "Expo Center",
+    "eventSeats": "100",
+    "eventPrice": "50",
+    "bookingName": "Qasim Bin Abrar Syed",
+    "bookingEmail": "qasimbinabrarsyed@gmail.com",
+    "bookingPhone": "03001234567",
+    "bookingDetailsUrl": "https://eventhub.rahulshettyacademy.com/bookings"
+}
